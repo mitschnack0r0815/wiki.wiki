@@ -24,7 +24,7 @@ services:
       - /path/to/swag/config:/config
     ports:
       - 443:443
-      - 80:80 #optional
+      - 80:80 #optional (not rly)
     restart: unless-stopped
   duckdns:
     image: lscr.io/linuxserver/duckdns:latest
