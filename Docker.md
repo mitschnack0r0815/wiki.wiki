@@ -33,4 +33,5 @@ Test:
 # General Commands
 
 `docker stop $(docker ps -aq)`
+
 `docker compose -f ../mongo.yml up -d`
