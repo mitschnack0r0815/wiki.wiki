@@ -1,4 +1,4 @@
-Install on RPi4:
+# Install on RPi4:
 
 Add Docker's official GPG key:
 
@@ -29,3 +29,8 @@ echo \
 Test:
 
 `sudo docker run hello-world`
+
+# General Commands
+
+`docker stop $(docker ps -aq)`
+`docker compose -f ../mongo.yml up -d`
