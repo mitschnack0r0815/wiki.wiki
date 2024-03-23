@@ -18,4 +18,5 @@
 ```
 cd <webserver>
 npm install
+npm audit fix
 ```
