@@ -11,3 +11,10 @@ sudo apt-get update
 # Install MongoDB:
 sudo apt-get install -y mongodb-org
 ```
+# run add_user.sh from inside of the container
+
+`docker exec -it mongo bash`
+
+`cd data/nerd`
+
+`./add_usr.sh`
