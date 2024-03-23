@@ -12,6 +12,12 @@ Add Docker's official GPG key:
 
 `sudo chmod a+r /etc/apt/keyrings/docker.asc`
 
+`sudo groupadd docker`
+
+`sudo usermod -aG docker $USER`
+
+`newgrp docker`
+
 
 # Add the repository to Apt sources:
 
