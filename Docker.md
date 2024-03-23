@@ -12,13 +12,6 @@ Add Docker's official GPG key:
 
 `sudo chmod a+r /etc/apt/keyrings/docker.asc`
 
-`sudo groupadd docker`
-
-`sudo usermod -aG docker $USER`
-
-`newgrp docker`
-
-
 # Add the repository to Apt sources:
 
 ```
@@ -31,6 +24,15 @@ echo \
 `sudo apt-get update`
 
 `sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
+
+`sudo groupadd docker`
+
+`sudo usermod -aG docker $USER`
+
+`newgrp docker`
+
+
+
 
 Test:
 
